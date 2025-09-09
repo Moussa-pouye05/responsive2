@@ -86,10 +86,13 @@ span{
         justify-content: space-evenly;
     }
     .bloc-droite{
-    grid-template-columns: 50px 80px 50px ;
+    grid-template-columns: 70px 90px 70px ;
     grid-template-rows: 25px 50px 50px 25px;
     }
-}
-.bloc6{
+    .bloc6{
     padding: 13px;
+  }
+  span{
+    text-align:center;
+  }
 }
